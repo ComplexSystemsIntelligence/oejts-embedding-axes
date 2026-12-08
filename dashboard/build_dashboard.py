@@ -435,7 +435,7 @@ td {{ padding: 4px 6px; border-top: 1px solid #f0f0f0; font-variant-numeric: tab
 footer {{ padding: 10px 6vw 40px; color: #555; font-size: 0.86em; line-height: 1.55; max-width: 1100px; }}
 </style></head><body>
 <header>
-<h1>Language-model embeddings of bipolar questionnaire items anticipate how well new items separate respondents</h1>
+<h1>Language-model embeddings capture how candidate items for a personality inventory discriminate</h1>
 <p>János Abonyi, Péter Tombor and Éva Bodnár · University of Pannonia · manuscript under review</p>
 <p>Four axes are estimated in sentence-embedding space from the {MAC['nDefining']} bipolar items of the Open Extended
 Jungian Type Scales (OEJTS 1.2) and oriented by the published scoring key; no response data enter the estimation.

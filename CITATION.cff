@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code or data, please cite the paper and this repository."
-title: "Language-model embeddings of bipolar questionnaire items anticipate how well new items separate respondents: data, code and results dashboard"
+title: "Language-model embeddings capture how candidate items for a personality inventory discriminate: data, code and results dashboard"
 type: software
 authors:
   - family-names: Abonyi
@@ -27,7 +27,7 @@ keywords:
   - OEJTS
 preferred-citation:
   type: article
-  title: "Language-model embeddings of bipolar questionnaire items anticipate how well new items separate respondents"
+  title: "Language-model embeddings capture how candidate items for a personality inventory discriminate"
   authors:
     - family-names: Abonyi
       given-names: János

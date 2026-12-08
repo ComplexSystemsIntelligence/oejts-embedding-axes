@@ -1,4 +1,4 @@
-# Language-model embeddings of bipolar questionnaire items anticipate how well new items separate respondents
+# Language-model embeddings capture how candidate items for a personality inventory discriminate
 
 [![Results dashboard](https://img.shields.io/badge/results-dashboard-1f2a36)](https://complexsystemsintelligence.github.io/oejts-embedding-axes/)
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ComplexSystemsIntelligence/oejts-embedding-axes/blob/main/oejts_axes_v2.ipynb)
