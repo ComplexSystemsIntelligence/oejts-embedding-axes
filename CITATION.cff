@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code or data, please cite the paper and this repository."
-title: "Bipolar psychological item contrasts predict held-out item statistics in language-model embedding space: data, code and results dashboard"
+title: "Language-model embeddings of bipolar questionnaire items anticipate how well new items separate respondents: data, code and results dashboard"
 type: software
 authors:
   - family-names: Abonyi
@@ -27,7 +27,7 @@ keywords:
   - OEJTS
 preferred-citation:
   type: article
-  title: "Bipolar psychological item contrasts predict held-out item statistics in language-model embedding space"
+  title: "Language-model embeddings of bipolar questionnaire items anticipate how well new items separate respondents"
   authors:
     - family-names: Abonyi
       given-names: János
