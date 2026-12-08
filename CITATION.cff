@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper and this repository."
+title: "Bipolar psychological item contrasts predict held-out item statistics in language-model embedding space: data, code and results dashboard"
+type: software
+authors:
+  - family-names: Abonyi
+    given-names: János
+    affiliation: University of Pannonia
+    orcid: "https://orcid.org/0000-0001-8593-1493"
+  - family-names: Tombor
+    given-names: Péter
+    affiliation: University of Pannonia
+  - family-names: Bodnár
+    given-names: Éva
+    affiliation: University of Pannonia
+repository-code: "https://github.com/ComplexSystemsIntelligence/oejts-embedding-axes"
+url: "https://complexsystemsintelligence.github.io/oejts-embedding-axes/"
+license: MIT
+version: "v1.0.0"
+date-released: "2026-12-08"
+keywords:
+  - language-model embeddings
+  - psychological measurement
+  - item development
+  - bipolar items
+  - semantic geometry
+  - OEJTS
+preferred-citation:
+  type: article
+  title: "Bipolar psychological item contrasts predict held-out item statistics in language-model embedding space"
+  authors:
+    - family-names: Abonyi
+      given-names: János
+    - family-names: Tombor
+      given-names: Péter
+    - family-names: Bodnár
+      given-names: Éva
+  year: 2026
+  notes: "Manuscript under review at Scientific Reports"

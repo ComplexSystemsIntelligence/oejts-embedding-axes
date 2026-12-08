@@ -1,0 +1,261 @@
+source_row,left,right,valence_left,valence_right,valence_diff
+1,likes action,likes drama,6.720000000000001,5.905,-0.8150000000000004
+2,realistic,imaginative,5.89,6.65,0.7600000000000007
+3,criticism leads to feelings of guilt,criticism leads to feelings of anger,4.547499999999999,4.6,0.05250000000000021
+4,loses track of time,good sense of time,4.99,6.526666666666666,1.5366666666666662
+5,angry,resentful,2.53,3.0,0.4700000000000002
+6,wishes their life was more interesting,finds their life interesting enough,6.866666666666667,6.636666666666667,-0.23000000000000043
+7,talks over a decision with other people,makes it alone,6.07,4.97,-1.1000000000000005
+8,"when judging others, considers intent",only considers outcome,5.43,6.09,0.6600000000000001
+9,makes things,breaks things,6.09,5.1,-0.9900000000000002
+10,likes knowing all the facts,likes filling in the blanks,6.830000000000001,5.890000000000001,-0.9400000000000004
+11,learns before doing,learns while doing,6.85,6.85,0.0
+12,careful,extreme,6.32,5.65,-0.6699999999999999
+13,uses reason,uses instinct,5.725,5.425,-0.2999999999999998
+14,learns by doing,learns by watching,6.85,6.15,-0.6999999999999993
+15,trusts personal experience,trusts theory,6.739999999999999,6.445,-0.29499999999999904
+17,often thinks about what they should have done differently,does not second guess,6.295,5.205,-1.0899999999999999
+18,likes small talk,hates small talk,6.613333333333333,6.03,-0.583333333333333
+20,thinks role models are important,thinks the importance of role models is exaggerated,6.245,5.782,-0.4630000000000001
+21,interested in realities,interested in possibilities,6.28,6.6899999999999995,0.40999999999999925
+22,afraid of the dark,likes the dark,3.665,6.26,2.5949999999999998
+24,focuses on the big picture,takes care of the little details,6.283333333333334,6.01,-0.2733333333333343
+25,wants to be treated right,just doesn't want to be treated wrong,6.72,5.359999999999999,-1.3600000000000003
+26,humble,can be a bit arrogant,6.52,3.785,-2.7349999999999994
+27,wants a destiny,afraid of fate,6.365,3.815,-2.5500000000000003
+28,can be a bit arrogant,humble,3.785,6.52,2.7349999999999994
+30,confident,unsure,7.56,3.37,-4.1899999999999995
+33,manipulates things behind the scenes,leads from the front,4.575,5.56,0.9849999999999994
+34,trusting,paranoid,7.24,2.9,-4.34
+35,tricky,steady,4.78,6.67,1.8899999999999997
+36,assured by routine,bored by routine,5.640000000000001,3.95,-1.6900000000000004
+37,needs certainty,needs flexibility,5.915,6.175000000000001,0.2600000000000007
+39,feels unlucky,feels very lucky,4.484999999999999,6.795,2.3100000000000005
+40,cares if something is good or bad,cares if something is true or false,5.919999999999999,5.803333333333334,-0.11666666666666536
+41,methodical,astonishing,5.11,6.53,1.42
+42,cautious,bold,6.05,6.68,0.6299999999999999
+43,likes nature,likes human industry,7.16,6.32,-0.8399999999999999
+44,caffeine (or other stimulant) gives a major boost,hardly notices the effects,6.504,5.263333333333333,-1.2406666666666668
+45,somber,enthusiastic,,7.55,
+46,wants loyal friends,wants fun friends,6.699999999999999,7.053333333333334,0.3533333333333344
+47,no one knows what they are talking about,some people know what they are talking about,6.73,6.73,0.0
+48,sentimental,grim,6.27,2.41,-3.8599999999999994
+49,like to listen to stories,likes to tell stories,7.206666666666667,6.66,-0.5466666666666669
+50,adapts to the world,wants the world to adapt to them,6.15,6.1000000000000005,-0.04999999999999982
+51,double checks their work,hopes for the best,5.793333333333333,5.89,0.09666666666666668
+52,"if a lawyer, would prefer to be a prosecutor",would prefer to be defense attorney,4.37,4.883333333333334,0.5133333333333336
+54,good with names,bad with names,6.755,4.43,-2.325
+55,likes to eavesdrop,finds other people's conversations too boring,5.745,5.293333333333333,-0.4516666666666671
+56,decides,guesses,6.28,5.18,-1.1000000000000005
+58,has been through a lot of tough times,has had an easy life,5.18,7.074999999999999,1.8949999999999996
+59,abstains,indulges,4.4,6.33,1.9299999999999997
+60,answers mail right away,gets behind on answering mail,6.566666666666666,6.156666666666666,-0.41000000000000014
+61,fears sharing secrets,enjoys sharing secrets,4.826666666666667,6.406666666666666,1.5799999999999992
+62,wants to impress authority,rebels against authority,5.669999999999999,4.5649999999999995,-1.1049999999999995
+63,careful,lives dangerously,6.32,5.140000000000001,-1.1799999999999997
+64,careful,spontaneous,6.32,6.63,0.3099999999999996
+65,always finishes sentences,can trail off in the middle of a sentences,5.77,5.5,-0.2699999999999996
+66,reads books,watches movies,6.890000000000001,6.345000000000001,-0.5449999999999999
+68,likes being drunk,feels uncomfortable when drunk,5.75,4.343333333333333,-1.4066666666666672
+70,sincere,sarcastic,6.86,4.24,-2.62
+71,always has a backup plan,never needs a backup plan,5.994999999999999,5.8133333333333335,-0.18166666666666575
+72,appreciates the scenery around them,too distracted to take a look,6.755,4.816666666666666,-1.9383333333333335
+73,worries most about tripping and falling in the dark,imagines monsters in the dark,3.69,4.943333333333333,1.2533333333333334
+74,friendly,distant,7.84,4.74,-3.0999999999999996
+75,seeks clarity,seeks harmony,6.755,6.9,0.14500000000000046
+77,thinks about things from the top down,reasons from the bottom up,6.34,4.9399999999999995,-1.4000000000000004
+78,would hate to be called weird,does not want to be thought of as normal,4.41,6.31,1.8999999999999995
+79,well-rounded,deep,5.89,5.44,-0.4499999999999993
+80,wants a normal lifespan,wants to live forever,6.085,6.975,0.8899999999999997
+81,enthusiastic,deliberate,7.55,4.8,-2.75
+82,tries to be different,tries to be normal,5.91,6.17,0.2599999999999998
+83,has not changed much,very different than before,5.09,5.91,0.8200000000000003
+84,tense,relaxed,2.75,7.25,4.5
+85,makes rules,breaks rules,5.295,4.8,-0.4950000000000001
+86,literal,poetic,5.84,6.83,0.9900000000000002
+87,needs to work,only works because they must,5.25,5.05,-0.20000000000000018
+88,liked school,hated school,6.425000000000001,5.550000000000001,-0.875
+89,comes up with ideas and convinces other people of them,critically evaluates the ideas of others,6.086666666666666,5.3775,-0.7091666666666656
+90,looks on the bright side,finds faults,6.036666666666666,4.99,-1.046666666666666
+91,thinks it is better to be naive,thinks it is better to be paranoid,5.449999999999999,4.79,-0.6599999999999993
+92,worries about getting scammed all the time,too trusting,3.8499999999999996,7.24,3.3900000000000006
+93,jealous,greedy,2.38,2.1,-0.2799999999999998
+94,worried about the dangers of technology,thinks technology is always good,3.8200000000000003,6.7,2.88
+97,prefers to be first mate,prefers to be captain,6.71,5.665,-1.045
+98,flowing,twitching,5.68,4.26,-1.42
+99,sticks to the plan,adapts the plan on the fly,5.705,6.013333333333333,0.3083333333333327
+100,idealistic,cynical,6.5,3.3,-3.2
+101,artistic,scientific,7.0,5.95,-1.0499999999999998
+102,has deep interests,has many interests,6.050000000000001,6.66,0.6099999999999994
+103,finds natural disasters exciting,finds natural disasters tragic,5.6325,4.525,-1.1075
+105,people-oriented,task-oriented,,6.05,
+106,everyone breaks the law now and then,only bad people break the law,4.824999999999999,4.296666666666667,-0.5283333333333324
+107,tells others about their plans,tells others about what they have done,5.6066666666666665,5.34,-0.2666666666666666
+108,keep room door closed,leaves door open,5.6325,5.416666666666667,-0.21583333333333332
+109,wants to know what others think,decides on their own,6.2275,6.28,0.05250000000000021
+110,eager,reluctant,6.37,3.76,-2.6100000000000003
+111,respects the letter of the law,follows the spirit of the law,5.673333333333333,5.456666666666667,-0.2166666666666659
+112,criticizes themselves,accepts themselves,2.41,6.39,3.9799999999999995
+113,sounds and smells often bring back childhood memories,childhood memories never come unintentionally,6.155,6.135,-0.020000000000000462
+114,quick thinker,deep thinker,6.67,6.35,-0.3200000000000003
+115,likes words,likes numbers,6.605,6.515000000000001,-0.08999999999999986
+116,argues for ideas,argues against ideas,5.1,5.1,0.0
+118,complicated,uncomplicated,3.82,6.33,2.5100000000000002
+119,hates the dentist,does not mind the dentist,4.765000000000001,5.27,0.504999999999999
+121,"if a lawyer, would prefer to be a defense attorney",would prefer to be prosecutor,4.647500000000001,4.585,-0.06250000000000089
+122,gives hints,tell it straight up,6.890000000000001,5.27,-1.620000000000001
+123,timid,offensive,3.37,3.8,0.4299999999999997
+124,thinks only the lucky succeed,knows only the hard-working get lucky,7.016666666666667,5.926,-1.0906666666666665
+125,judges music based on melody,judges music based on lyrics,5.9725,5.915000000000001,-0.05749999999999922
+127,relaxes,daydreams,7.82,7.15,-0.6699999999999999
+128,views things as many shades of grey,views things as black and white,6.29,6.083333333333333,-0.206666666666667
+129,keeps pets,has no interest in pets,6.6850000000000005,6.855,0.16999999999999993
+130,easy to gross out,fascinated by disgusting things,5.335,4.635,-0.7000000000000002
+131,fumbling,graceful,3.7,6.95,3.25
+132,hopeful,fearful,7.44,2.66,-4.78
+133,shares deepest secrets,has no secrets worth sharing,5.775,5.775,0.0
+134,light sleeper,deep sleeper,6.195,5.640000000000001,-0.5549999999999997
+135,comfortable,troubled,7.67,3.11,-4.5600000000000005
+136,likes pop music,hates pop music,7.053333333333334,6.47,-0.5833333333333339
+137,get a task done in one go,does a task a little at a time,6.153333333333333,5.853333333333334,-0.29999999999999893
+138,has to be lost for a long time before they ask for help,will stop and ask for directions right away,5.257499999999999,5.8625,0.6050000000000004
+139,feels very lucky,feels unlucky,6.795,4.484999999999999,-2.3100000000000005
+140,interested in family history,wants to leave that all behind,6.6933333333333325,5.34,-1.3533333333333326
+141,how it is done matters,only the end results matters,5.82,5.553333333333334,-0.2666666666666666
+142,jokes about things,jokes about people,7.88,7.88,0.0
+144,gets broken up with,does the breaking up,4.42,5.1,0.6799999999999997
+145,likes change,resists change,6.265000000000001,4.52,-1.745000000000001
+146,eats quickly,savours the flavour,6.59,,
+147,finds the world interesting,finds the world boring,6.5633333333333335,5.206666666666667,-1.3566666666666665
+148,likes popular music,likes music that is not well known,6.94,7.555,0.6149999999999993
+149,remembers everything they did on their birthday before last,remembers not so much,6.4350000000000005,6.5,0.0649999999999995
+150,careful with money,a high roller,6.71,5.56,-1.1500000000000004
+151,has an accurate internal clock,often has no idea what time it is,6.083333333333333,6.324999999999999,0.24166666666666625
+152,supports a strong government,supports strong personal freedoms,5.826666666666667,6.8774999999999995,1.0508333333333324
+153,judges a painting on how realistic it is,judges a painting by deeper criteria,5.56,5.3950000000000005,-0.16499999999999915
+155,tries to give convincing speeches,tries to give inspiring speeches,6.316666666666666,6.923333333333333,0.6066666666666665
+156,loyal to friends,loyal to family,7.05,7.279999999999999,0.22999999999999954
+158,likes getting gifts,has no need for gifts,7.355,6.359999999999999,-0.995000000000001
+159,cheerful,gloomy,8.0,3.15,-4.85
+160,prefers the old ways,tries new ways,4.906666666666667,6.795,1.8883333333333328
+161,wants aliens to exist,hopes that they do not,5.45,5.89,0.4399999999999995
+162,wishes they could read minds,wishes they could fly,6.8566666666666665,6.6,-0.2566666666666668
+163,impatient,tolerant,3.53,5.9,2.3700000000000006
+164,jittery,smooth,3.35,6.42,3.07
+165,well dressed,scruffy,6.42,4.42,-2.0
+166,never wants to make a mistake,accepts mistakes as inevitable,4.993333333333333,4.46,-0.5333333333333332
+167,chooses carefully,chooses randomly,6.16,5.6850000000000005,-0.47499999999999964
+168,eats slowly,eats rapidly,5.55,5.835,0.28500000000000014
+169,people are basically good,people are basically evil,7.89,2.34,-5.55
+170,interests often change,has stable interests,5.875,5.93,0.054999999999999716
+171,thinks people can change,thinks people will only stay the same,5.885,6.41,0.5250000000000004
+173,tries to behave intelligently,tries to show their creativity,6.925,6.82,-0.10499999999999954
+174,wants a big house,wants a cozy house,6.276666666666667,6.823333333333334,0.5466666666666669
+176,feels that time passes to slowly,feels that time passes to quickly,5.4,5.92,0.5199999999999996
+177,aware of surroundings,easy to sneak up on,6.615,5.9,-0.7149999999999999
+178,serious,silly,5.88,6.72,0.8399999999999999
+179,enjoys cracking joints,cracking joints is gross,5.223333333333334,3.733333333333333,-1.4900000000000007
+180,tries to give inspiring speeches,tries to give convincing speeches,6.923333333333333,6.316666666666666,-0.6066666666666665
+181,identifies with characters in stories,never really seems to like any fictional characters,6.47,6.414,-0.05600000000000005
+182,wants to be tough,wants to be classy,5.225,6.3149999999999995,1.0899999999999999
+183,sees the glass as glass half full,sees it as half empty,5.8075,5.0249999999999995,-0.7825000000000006
+186,has meaningful dreams,"has dreams that make no sense, about things that do not matter",7.109999999999999,6.3575,-0.7524999999999995
+187,always looks for the best price,takes the first price,5.445,5.696666666666666,0.25166666666666604
+189,wants honest friends,wants impressive friends,6.983333333333333,6.613333333333333,-0.3700000000000001
+190,wants to be normal,wants to be different,6.085,5.955,-0.1299999999999999
+191,takes stuff to mellow out,takes stuff to amp up,5.786666666666666,5.489999999999999,-0.29666666666666686
+193,likes civilization,wants to get back to nature,6.82,5.9325,-0.8875000000000002
+195,likes to drive fast,likes to keep it under control,6.970000000000001,6.0633333333333335,-0.9066666666666672
+196,worries about who they are,accepts who they are,2.1,6.39,4.289999999999999
+197,frequently embarrassed,shameless,4.54,3.89,-0.6499999999999999
+198,needs silence to sleep,can sleep through anything,5.973333333333333,7.22,1.246666666666667
+199,shows anger,hides anger,4.205,3.7,-0.5049999999999999
+200,ambitious,rebellious,6.33,3.89,-2.44
+201,remembers dreams,does not,6.965,,
+202,likes team sports,likes individual sports,6.766666666666667,6.853333333333333,0.086666666666666
+203,trendy,hardcore,4.95,4.84,-0.11000000000000032
+204,bounces around the room,remains calm,5.824999999999999,6.285,0.46000000000000085
+205,likes stories with lots of action,likes stories with lots of twists,6.903333333333333,6.44,-0.46333333333333293
+206,thinks some people are all bad,knows everyone has a little bit of good in them,4.96,6.4175,1.4575000000000005
+207,likes certain types of music,likes all types,6.82,6.75,-0.07000000000000028
+208,worries about getting let down,worries about letting other people down,4.025,2.1,-1.9250000000000003
+209,brave,careful,7.38,6.32,-1.0599999999999996
+210,hates people who show off,maybe a little impressed by people who show off,5.800000000000001,6.16,0.35999999999999943
+211,enjoys mental competition,enjoys physical competition,5.859999999999999,6.3,0.4400000000000004
+212,stays up late,rises early,4.7299999999999995,5.795,1.0650000000000004
+213,often mistaken as being angry,anger often goes unnoticed by others,2.53,4.076666666666667,1.5466666666666673
+214,cooperative,competitive,6.62,5.45,-1.17
+215,fears death,accepts death,2.41,4.14,1.7299999999999995
+216,passive,aggressive,4.84,3.08,-1.7599999999999998
+217,creative,wise,7.06,7.42,0.3600000000000003
+218,makes repairs,buys new,5.49,7.25,1.7599999999999998
+219,has an average taste in music,has superior taste in music,6.396666666666666,6.890000000000001,0.49333333333333496
+220,reacts deliberately,reacts instantly,4.975,5.495,0.5200000000000005
+221,has many interests,has deep interests,6.66,6.050000000000001,-0.6099999999999994
+223,has neat handwriting,has messy handwriting,6.355,4.38,-1.9750000000000005
+224,likes being on solid ground,dreams of the sea,6.123333333333334,6.994999999999999,0.8716666666666653
+225,bothered by spelling mistakes,"is fine with spelling mistakes, as long as the meaning comes through",4.36,5.470000000000001,1.1100000000000003
+226,likes spring,likes fall,7.54,5.665,-1.875
+227,forever young,all grown up,6.31,,
+228,passionate,jaded,7.17,3.62,-3.55
+229,poor sense of smell,good sense of smell,5.383333333333333,6.79,1.4066666666666672
+231,arrogant,insecure,2.52,2.3,-0.2200000000000002
+232,bonds over shared interests,bonds through shared experience,6.4399999999999995,6.555,0.11500000000000021
+234,envious of what other people have,envious of what other people are,3.52,3.52,0.0
+235,often misplaces their keys,has a system so that does not happen,4.685,5.5,0.8150000000000004
+237,gets bored of songs quickly,never gets tired of a good song,5.6775,6.465,0.7874999999999996
+238,hates conflict,makes trouble,4.37,4.48,0.11000000000000032
+239,practical,dreamy,5.63,7.52,1.8899999999999997
+240,must be special,content to be normal,7.5,6.4350000000000005,-1.0649999999999995
+241,prefers to be captain,rather be first mate,5.665,7.255,1.5899999999999999
+242,does not vary diet,tries new foods,4.46,7.6,3.1399999999999997
+243,knows what they want,still trying to figure it all out,6.41,5.365,-1.045
+244,gives complements,receives compliments,7.215,7.1899999999999995,-0.025000000000000355
+245,"likes to \""just drive\""",would never drive without a purpose,6.970000000000001,6.585,-0.3850000000000007
+246,thinks about what they would do as a criminal,does not like the idea of crime,4.395,5.48,1.0850000000000009
+247,wants deep friendships,wants many friendships,6.400000000000001,6.88,0.47999999999999865
+248,scheduled,spontaneous,4.71,6.63,1.92
+249,steady,unstable,6.67,3.43,-3.2399999999999998
+250,prefer to run a small business,prefer to run a large corporation,5.8175,5.405,-0.41249999999999964
+251,rises early,sleeps late,5.795,5.27,-0.5250000000000004
+252,bothered by disgusting things,fails to notice how gross things are,3.3550000000000004,3.823333333333333,0.4683333333333324
+253,starts over when they fail,tries something new when they fail,4.37,5.005,0.6349999999999998
+254,prefer to read the news,prefer to read a story,5.7700000000000005,6.54,0.7699999999999996
+255,likes to tell stories,like to listen to stories,6.66,7.206666666666667,0.5466666666666669
+256,always looking to taste something new,could eat the same thing every day,6.753333333333333,6.73,-0.02333333333333254
+257,likes sports,bored by sports,7.195,4.95,-2.245
+258,hates being photographed,loves it,6.15,8.0,1.8499999999999996
+260,works in fits and bursts,works through it steadily,5.586666666666666,5.05,-0.5366666666666662
+261,open,guarded,6.14,5.89,-0.25
+262,tries a sensible solution,tries a clever solution,6.52,6.83,0.3100000000000005
+263,leads from the front,manipulates things behind the scenes,5.56,4.575,-0.9849999999999994
+264,normal,alternative,6.17,5.33,-0.8399999999999999
+265,likes looking at pictures of them as a baby,hates that,6.82,5.69,-1.13
+266,reads the instructions first,jumps right into it,6.426666666666667,6.880000000000001,0.45333333333333403
+267,reckless,solid,3.09,5.65,2.5600000000000005
+268,feels most content at the start of the day,feels most content at the end of the day,6.435,6.015,-0.41999999999999993
+269,would enjoy being stranded on an island,would want to be rescued as quickly as possible,6.616666666666667,6.5649999999999995,-0.05166666666666764
+270,reflective,active,5.57,6.47,0.8999999999999995
+271,does a good job handling the preparation,does a good job handling the fallout,6.22,5.5249999999999995,-0.6950000000000003
+272,mysterious,reliable,6.05,7.3,1.25
+273,still in contact with first friends,loses touch with old friends,6.763333333333333,5.0525,-1.7108333333333325
+274,follows rules,breaks rules,4.66,4.8,0.13999999999999968
+276,embarrassed by the things they daydream about,proud of the things they daydream about,5.33,7.075,1.745
+277,puts time into choosing/preparing food,goes for whatever is simplest,5.906,,
+278,has difficulty explaining their ideas,confident explaining their ideas,5.010000000000001,6.673333333333333,1.6633333333333322
+279,focuses on one thing at a time,multitasks,6.04,,
+280,does their best,does what they need to get by,,5.77,
+281,buys things they like,only buys things they really need,7.130000000000001,6.453333333333333,-0.6766666666666676
+282,obsessed with travelling,no need to see the world,4.86,6.06,1.1999999999999993
+283,trusts personal experience,trusts theoretical knowledge,6.739999999999999,6.44,-0.29999999999999893
+284,no need to see the world,obsessed with travelling,6.06,4.86,-1.1999999999999993
+286,demands precision,satisfied with good enough,5.24,7.525,2.285
+288,prefer to be wealthy,prefer to be famous,5.995,5.755,-0.2400000000000002
+289,never edits their writing once they are done,always goes back and makes many revisions,4.725,5.156666666666666,0.43166666666666664
+291,tactful with others,blunt with others,5.795,5.03,-0.7649999999999997
+292,nervous,calm,3.56,6.89,3.3299999999999996
+293,likes music,likes the visual arts,7.555,6.763333333333333,-0.791666666666667
+294,happy at home,obsessed with travelling,7.9750000000000005,4.86,-3.115
+296,okay,perfect,,7.19,
+297,judges a painting on how realistic it is,judges a painting on the feeling it conveys,5.56,5.5975,0.03750000000000053
+298,saves it,uses it,7.26,5.18,-2.08

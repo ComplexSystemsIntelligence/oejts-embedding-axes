@@ -1,0 +1,30 @@
+{
+  "generator": "mistral/mistral-large-3",
+  "verifier": "deepseek/deepseek-v3.2",
+  "gateway": "https://ai-gateway.vercel.sh/v1",
+  "generation_seed": 656,
+  "verification_seed": 657,
+  "temperature_generation": 0.7,
+  "temperature_verification": 0.0,
+  "requested_pairs_per_dichotomy": 40,
+  "pole_descriptions": {
+    "IE": [
+      "draws energy from social interaction, outgoing, expressive, seeks external stimulation",
+      "draws energy from solitude, reserved, reflective, prefers depth over breadth of contact"
+    ],
+    "SN": [
+      "attends to patterns, future possibilities, abstract meanings, imaginative connections",
+      "attends to concrete facts, present realities, practical details, direct experience"
+    ],
+    "FT": [
+      "decides through impartial logic, consistency, objective criteria, detached analysis",
+      "decides through personal values, empathy, harmony, impact on people"
+    ],
+    "JP": [
+      "prefers flexibility, spontaneity, open options, adapting plans on the fly",
+      "prefers structure, planning, closure, organized schedules, settled decisions"
+    ]
+  },
+  "prompt_template": "Generate {n} English behavioural statement pairs.\n\nEach pair must describe the SAME everyday work or social situation with two\nalternative behavioural responses.\n\nStatement \"a\" must be typical of a person who: {desc_a}.\nStatement \"b\" must be typical of a person who: {desc_b}.\n\nRequirements:\n- both sentences refer to the same context, similar length, at most 25 words each;\n- no personality-test or typology terminology;\n- neither sentence more socially desirable than the other;\n- return exactly {n} pairs as a JSON object of the form {{\"pairs\": [{{\"context\": \"...\", \"a\": \"...\", \"b\": \"...\"}}]}} and nothing else.\n",
+  "verification_suffix": "\nReturn a JSON object of the form {\"items\": [{\"pair_id\": 0, \"same_context\": true, \"polarity\": \"correct\", \"balanced_valence\": true, \"ok\": true, \"comment\": \"...\"}]} with one entry per pair_id and nothing else."
+}

@@ -1,0 +1,47 @@
+{
+  "title": "Bipolar psychological item contrasts predict held-out item statistics in language-model embedding space: data, code and results dashboard",
+  "upload_type": "software",
+  "description": "<p>Data, code and results for the manuscript <em>Bipolar psychological item contrasts predict held-out item statistics in language-model embedding space</em> (J. Abonyi, P. Tombor, É. Bodnár; under review at Scientific Reports).</p><p>The archive contains the executed analysis notebook, the archived OEJTS 1.2 development page and the parsed screening table, cached embeddings for four embedding models and four anchor templates, synthetic contrast pairs from two generator arms with verification annotations, all result tables and figures, the LaTeX macros holding every number in the manuscript, and the source of the interactive results dashboard (https://complexsystemsintelligence.github.io/oejts-embedding-axes/).</p>",
+  "notes": "Code: MIT License. OEJTS-derived material: CC BY-NC-SA 4.0 (openpsychometrics.org). Supported by the National Research, Development and Innovation Office of Hungary (NKFIH), grant ADVANCED_26 – 157695.",
+  "creators": [
+    {
+      "name": "Abonyi, János",
+      "affiliation": "HUN-REN–PE Complex Systems Monitoring Research Group, University of Pannonia, Veszprém, Hungary",
+      "orcid": "0000-0001-8593-1493"
+    },
+    {
+      "name": "Tombor, Péter",
+      "affiliation": "HUN-REN–PE Complex Systems Monitoring Research Group, University of Pannonia, Veszprém, Hungary"
+    },
+    {
+      "name": "Bodnár, Éva",
+      "affiliation": "Institute of Psychology and Mental Health, University of Pannonia, Veszprém, Hungary"
+    }
+  ],
+  "language": "eng",
+  "license": "mit",
+  "access_right": "open",
+  "keywords": [
+    "language-model embeddings",
+    "psychological measurement",
+    "item development",
+    "bipolar items",
+    "semantic geometry",
+    "OEJTS",
+    "psychometrics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/ComplexSystemsIntelligence/oejts-embedding-axes",
+      "relation": "isSupplementTo"
+    },
+    {
+      "identifier": "https://complexsystemsintelligence.github.io/oejts-embedding-axes/",
+      "relation": "isDocumentedBy"
+    },
+    {
+      "identifier": "https://openpsychometrics.org/tests/OJTS/development/",
+      "relation": "isDerivedFrom"
+    }
+  ]
+}
