@@ -40,6 +40,7 @@ TAU = 0.35
 
 MAC = dict(re.findall(r"\\newcommand\{\\([A-Za-z]+)\}\{(.*)\}\s*$",
                       open(os.path.join(OUT, "results_macros.tex"), encoding="utf-8").read(), flags=re.M))
+MAC = {k: v.replace("{,}", ",").replace("\\ensuremath{-}", "\u2212") for k, v in MAC.items()}
 
 
 def rd(name, index=None):
